@@ -4,7 +4,7 @@
 [Proyecto1-BI-Etapa1.pdf](https://github.com/Jeronimo2122/Proyecto1-BI/files/14898919/Proyecto1-BI-Etapa1.pdf)
 
 ## JupyterNotebook
-[P1-Etapa-JupyterNotebook.pdf](https://github.com/Jeronimo2122/Proyecto1-BI/files/14898943/P1-Etapa-JupyterNotebook.pdf)
+[P1-Etapa1-JupyterNotebook.pdf](https://github.com/Jeronimo2122/Proyecto1-BI/files/14898964/P1-Etapa1-JupyterNotebook.pdf)
 
 ## Archo de predicciones
 [predicciones_estudiantes.csv](https://github.com/Jeronimo2122/Proyecto1-BI/files/14898924/predicciones_estudiantes.csv)
