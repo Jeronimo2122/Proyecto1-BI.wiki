@@ -1,7 +1,8 @@
 # Proyecto1-BI Etapa 1
 
 ## Documento
-[Proyecto1-BI-Etapa1.pdf](https://github.com/Jeronimo2122/Proyecto1-BI/files/14898919/Proyecto1-BI-Etapa1.pdf)
+[Proyecto1-BI-Etapa1.pdf.pdf](https://github.com/Jeronimo2122/Proyecto1-BI/files/14899355/Proyecto1-BI-Etapa1.pdf.pdf)
+
 
 ## JupyterNotebook
 [P1-Etapa1-JupyterNotebook.pdf](https://github.com/Jeronimo2122/Proyecto1-BI/files/14898964/P1-Etapa1-JupyterNotebook.pdf)
